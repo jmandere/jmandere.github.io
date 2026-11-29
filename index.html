@@ -1,18 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Daily Quotes</title>
-
-
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
-
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UNC Study Spot Guide</title>
+  <meta name="description" content="Find a quiet corner or a group-friendly table on the UNC Chapel Hill campus.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-
-
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="index.html">UNC Study Spot Guide</a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="browse.html">Browse Spots</a></li>
+          <li><a href="about.html">About & Tips</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p>University of North Carolina at Chapel Hill</p>
+        <h1 id="hero-title">Find your place. Get into your flow.</h1>
+        <p>A quiet corner before an exam. A table for your whole team. Discover a study space that works for you.</p>
+        <div class="buttons">
+          <a class="button primary" href="browse.html#quiet">Find a quiet spot</a>
+          <a class="button secondary" href="browse.html#group">Find a group spot</a>
+        </div>
+        <p class="hero-note">Explore by noise level, hours and the little things that matter.</p>
+      </div>
+      <div class="hero-image">
+        <img src="images/wilson.jpg" alt="Rows of wooden reading tables under a chandelier in Wilson Library.">
+        <p>Wilson Library: a little space to think.</p>
+      </div>
+    </section>
+
+    <section class="featured" aria-labelledby="featured-title">
+      <h2 id="featured-title">A good place to start</h2>
+      <p class="intro">Different spaces for different kinds of study days.</p>
+      <ul class="cards">
+        <li class="card">
+          <img src="images/wilson.jpg" alt="Rows of wooden reading tables under a chandelier in Wilson Library.">
+          <p>Quiet</p>
+          <h3>Wilson Library</h3>
+          <p>Long tables, bookish atmosphere.</p>
+          <p class="hours">Mon- Fri, 9am- 6pm</p>
+          <a href="wilson-library.html">Explore this spot<span class="hidden-text">: Wilson Library</span></a>
+        </li>
+        <li class="card">
+          <img src="images/graham.jpg" alt="Students sitting on couches studying in Graham Memorial Hall.">
+          <p>Quiet</p>
+          <h3>Graham Memorial Hall</h3>
+          <p>Natural light and room to focus.</p>
+          <p class="hours">7:30am- 9pm</p>
+          <a href="graham-memorial.html">Explore this spot<span class="hidden-text">: Graham Memorial Hall</span></a>
+        </li>
+        <li class="card">
+          <img src="images/davis.png" alt="Students working at large shared tables in Davis Library.">
+          <p>Group-friendly</p>
+          <h3>Davis Library</h3>
+          <p>Shared tables for conversations and collaboration.</p>
+          <p class="hours">7:30am- 2am</p>
+          <a href="davis-library.html">Explore this spot<span class="hidden-text">: Davis Library</span></a>
+        </li>
+      </ul>
+      <a class="button secondary" href="browse.html">Browse all spots</a>
+    </section>
+
+    <section class="how" aria-labelledby="how-title">
+      <h2 id="how-title">Less searching. More studying.</h2>
+      <ol class="steps">
+        <li>
+          <p class="tag">01</p>
+          <h3>Choose your pace</h3>
+          <p>Find a quiet place to focus or a group-friendly table to work together.</p>
+        </li>
+        <li>
+          <p class="tag">02</p>
+          <h3>Check the details</h3>
+          <p>Compare hours, noise levels and outlets before you pack your bag.</p>
+        </li>
+        <li>
+          <p class="tag">03</p>
+          <h3>Make yourself at home</h3>
+          <p>Pick a spot, settle in and get a little closer to your next big idea.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="tips" aria-labelledby="tips-title">
+      <div>
+        <h2 id="tips-title">A better study session starts before you sit down.</h2>
+        <p>A few small habits can make a big difference.</p>
+      </div>
+      <div>
+        <h3>Plan one clear goal</h3>
+        <p>Decide what you want to finish before you open your laptop.</p>
+        <h3>Match your space to your task</h3>
+        <p>Choose quiet for deep focus; save discussion for shared spaces.</p>
+        <a href="about.html">More study tips</a>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Your next productive hour starts here.</h2>
+      <p>Find a spot that fits today.</p>
+      <a class="button primary" href="browse.html">Explore study spots</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>UNC Study Spot Guide</p>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse Spots</a></li>
+        <li><a href="about.html">About & Tips</a></li>
+      </ul>
+    </nav>
+    <p>A student project. Not affiliated with UNC Chapel Hill. Verify hours at hours.lib.unc.edu.</p>
+  </footer>
+</body>
+</html>
