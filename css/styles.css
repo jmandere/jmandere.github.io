@@ -10,6 +10,7 @@
 
 * { box-sizing: border-box; }
 
+
 body {
   margin: 0;
   font-family: Inter, Arial, sans-serif;
@@ -134,8 +135,14 @@ footer {
   background: var(--ink); 
   color: #fff; 
 }
-.footer a, .footer a:hover, .footer a:focus { 
-  color: #fff; 
+footer a,
+footer a:hover,
+footer a:focus {
+ color: #fff;
+}
+
+footer a:focus-visible {
+ outline-color: #fff;
 }
 .footer-links { 
   display: flex; 
